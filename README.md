@@ -1,5 +1,8 @@
-<h1 align="center">Hi, I'm Shreya Raj 👋</h1>
-<p align="center"><b>CS undergrad at BITS Pilani · building with AI, security & computer vision</b></p>
+<h1 align="center">Hey, I'm Shreya Raj 👋</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3DDC97&center=true&vCenter=true&width=560&lines=Computer+Science+%40+BITS+Pilani;Cybersecurity+%C3%97+AI;Building+tools+that+explain%2C+not+just+alert" alt="Typing SVG" /></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shreya-raj-65b80724a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -10,36 +13,29 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science student at **BITS Pilani** who enjoys building practical tools with AI — taking a confusing, real-world problem and turning it into something clear and useful.
+I'm a Computer Science student at **BITS Pilani** working where **cybersecurity meets AI**. Security analysts drown in alerts they don't have time to understand — I build tools that make sense of them.
 
-- 🏆 **1st Prize** — [Hackathon name], for building the **APA Portal**
-- 🛡️ **Practice School intern @ Mannai Technologies** (cybersecurity & IT services) — built SOClarity, an AI tool that explains security alerts
-- 🤖 Interested in **LLMs, computer vision**, and making AI output reliable rather than just confident
+- 🛡️ **Cybersecurity Intern @ Mannai Technologies** — designed and built **SOClarity**, an AI tool that explains SOC alerts in plain English, end to end
+- 🤖 Working with **local LLMs and vision-language models**, with a focus on making AI output *verifiable* instead of just confident
+- 🔐 Currently deepening my skills in **security operations, threat detection, and offensive/defensive security**
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏆 [APA Portal](REPO-LINK) — *1st Prize, [Hackathon name]*
-[One or two lines: what problem it solves and who uses it.]
+### 🛡️ [SOClarity](https://github.com/shreyax-r/soclarity) — *Clarity with every alert*
+An AI security copilot that lives in your browser. Select any alert or log line, right-click, and get an instant analyst-grade explanation.
 
-- [What you personally built — e.g. frontend pages, backend APIs, database]
-- [One notable feature]
+- 🧠 **Explains, doesn't guess** — summary, matching **MITRE ATT&CK** techniques, key fields, and next investigation steps
+- 🔒 **Privacy-first** — runs on a local LLM (Ollama) with sensitive values redacted; alert data never leaves the machine
+- ✅ **Hallucination-resistant** — rule-based parsers (Windows Event Log, SSH, UFW, sudo) and a grounding checker verify every claim the model makes
+- 🔍 **Splunk integration** pulls related historical events for context
+- 🔄 Re-architected mid-project after testing showed verdict-style AI answers were confidently wrong on unfamiliar alerts
 
-`[Tech]` `[Tech]` `[Tech]`
+`Python` `Flask` `Ollama` `Splunk` `MITRE ATT&CK` `Chrome Extension (MV3)`
 
-### 🔹 [SOClarity](https://github.com/shreyax-r/soclarity) — *Clarity with every alert*
-A Chrome extension + local-LLM backend that explains security alerts in plain English. Built during my internship at Mannai Technologies.
-
-- Select any alert or log line on a page → right-click → get a plain-English breakdown, matching **MITRE ATT&CK** techniques, and next steps to check
-- Runs on a **local LLM (Ollama)**, so alert data never leaves the machine
-- Rule-based parsers and a **grounding check** verify the model's answer instead of trusting it blindly
-- Optional **Splunk** integration for extra context
-
-`Python` `Flask` `Ollama` `Splunk` `Chrome Extension`
-
-### 🔹 [VisionAssist — VLM Distance Estimation](https://github.com/shreyax-r/vlm-distance)
-Computer vision course project on assistive vision for visually impaired users — testing how well vision-language models estimate distances in real scenes. Includes a research paper and a live demo.
+### 👁️ [VisionAssist — VLM Distance Estimation](https://github.com/shreyax-r/vlm-distance)
+Assistive vision research for visually impaired users — evaluating how accurately vision-language models judge real-world distances. Written up as a research paper with a live demo.
 
 `Python` `Computer Vision` `Vision-Language Models`
 
@@ -47,18 +43,36 @@ Computer vision course project on assistive vision for visually impaired users �
 
 ## 🛠️ Tech Stack
 
+**Languages & Tools**
 <p>
   <img src="https://skillicons.dev/icons?i=python,c,js,html,css,mysql,flask,git,github,linux,vscode" />
+</p>
+
+**Security & AI**
+<p>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square" />
+  <img src="https://img.shields.io/badge/SIEM-1F6FEB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
 </p>
 
 ---
 
 ## 🌱 Currently Learning
 
-- Web development
-- Core CS — Operating Systems, Computer Architecture, Theory of Computation
-- Machine learning and computer vision
+- 🔐 Cybersecurity — SOC operations, threat detection, network security
+- 🧠 Applying ML and LLMs to security problems
+- ⚙️ Core CS — Operating Systems, Computer Architecture, Theory of Computation
 
 ## 🎯 Goal
 
-To build useful, reliable software — and keep getting better at turning ideas into working products.
+To build security tools that analysts actually **trust** — fast, explainable, and grounded in real evidence.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shreyax-r&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyax-r&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
