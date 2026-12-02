@@ -34,6 +34,17 @@ An AI security copilot that lives in your browser. Select any alert or log line,
 
 `Python` `Flask` `Ollama` `Splunk` `MITRE ATT&CK` `Chrome Extension (MV3)`
 
+### 🎓 [PA / TA Application Portal](https://github.com/allurimohansrisaivarma-coder/PA-TA_intranet) — *Hackathon project*
+A full-stack prototype, built as a team for a hackathon, showing how a university could automate its entire Professional & Teaching Assistant cycle — from publishing calls to paying students. Designed around the BITS Pilani Dubai intranet; not deployed on the official portal.
+
+- 👥 **Three roles, strictly separated** — students apply, faculty select and manage their units, the admin office runs the cycle; cross-unit access is blocked server-side
+- 📲 **QR-code attendance** — faculty issue a per-session QR, scan it, and hours are credited automatically, including cover sessions
+- 🧮 **Clash checking, hour limits and eligibility rules** enforced by the server, with final notices exported as PDF / Excel / CSV
+- 🔐 **Security built in** — rate limiting, hardened sessions and headers, and a **tamper-evident audit log**
+- 🧪 Backed by **320+ automated tests**
+
+`Node.js` `Express` `SQLite` `JavaScript`
+
 ### 👁️ [VisionAssist — VLM Distance Estimation](https://github.com/shreyax-r/vlm-distance)
 Assistive vision research for visually impaired users — evaluating how accurately vision-language models judge real-world distances. Written up as a research paper with a live demo.
 
@@ -45,7 +56,7 @@ Assistive vision research for visually impaired users — evaluating how accurat
 
 **Languages & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css,mysql,flask,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,express,sqlite,mysql,flask,git,github,linux,vscode" />
 </p>
 
 **Security & AI**
@@ -64,15 +75,7 @@ Assistive vision research for visually impaired users — evaluating how accurat
 
 - 🔐 Cybersecurity — SOC operations, threat detection, network security
 - 🧠 Applying ML and LLMs to security problems
-- ⚙️ Core CS — Operating Systems, Computer Architecture, Theory of Computation
 
 ## 🎯 Goal
 
 To build security tools that analysts actually **trust** — fast, explainable, and grounded in real evidence.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreyax-r&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyax-r&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
